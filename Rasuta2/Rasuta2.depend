@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1770156826 source:c:\users\lana\onedrive - univerzitet u novom sadu\desktop\rasuta\rasuta2\bucket.c
+	"bucket.h"
+	<stdio.h>
+
+1770156717 c:\users\lana\onedrive - univerzitet u novom sadu\desktop\rasuta\rasuta2\bucket.h
+
+1770156855 source:c:\users\lana\onedrive - univerzitet u novom sadu\desktop\rasuta\rasuta2\hash.c
+	"hash.h"
+	<stdio.h>
+	<stdlib.h>
+
+1770156833 c:\users\lana\onedrive - univerzitet u novom sadu\desktop\rasuta\rasuta2\hash.h
+	<stdio.h>
+	"bucket.h"
+
+1770154666 source:c:\users\lana\onedrive - univerzitet u novom sadu\desktop\rasuta\rasuta2\main.c
+	<stdio.h>
+	<stdlib.h>
+	"hash.h"
+	"bucket.h"
+
